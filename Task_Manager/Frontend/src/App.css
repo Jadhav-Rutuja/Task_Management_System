@@ -1,0 +1,274 @@
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('https://www.invensislearning.com/blog/wp-content/uploads/2023/12/task-management-in-project-management-banner-image.jpg');
+    margin: 0;
+    padding: 0;
+}
+
+/* app */
+.app {
+    width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: rgb(255, 255, 255, 0.9);
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    
+}
+
+.app-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #4CAF50;
+}
+
+.app-header h1 {
+    margin: 0;
+    color: #333;
+}
+
+.header-content {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.user-info {
+    color: #000000;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.app-header button {
+    padding: 8px 16px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.app-header button:hover {
+    background-color: #45a049;
+}
+
+.logout-btn {
+    background-color: #f44336 !important;
+}
+
+.logout-btn:hover {
+    background-color: #da190b !important;
+}
+
+/*Task Form*/
+.task-form, .auth-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.task-form .form-in{
+    display: block;
+    width: 97%;
+    margin: 10px 0;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.task-form .form-desc{
+    display: block;
+    width: 97%;
+    margin: 10px 0;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    resize: vertical;
+}
+
+.task-form .form-status{
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.auth-form input {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.task-form button, .auth-form button {
+    padding: 8px 16px;
+    margin-top: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.task-form button:hover, .auth-form button:hover {
+    background-color: #2e8a33;
+}
+
+/*Task Item*/
+.task-item {
+    background-color: #fafafa;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+.task-item h3 {
+    margin: 0 0 5px 0;
+}
+
+.task-item p {
+    margin: 0 0 10px 0;
+}
+
+.task-item button {
+    margin-right: 5px;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.task-item button:hover {
+    opacity: 0.8;
+}
+
+.task-actions {
+    display: flex;
+    gap: 5px;
+}
+
+.task-item .edit-btn {
+    background-color: #2196F3;
+    color: white;
+}
+
+.task-item .delete-btn {
+    background-color: #f44336;
+    color: white;
+}
+
+/*Register and Login*/
+.auth-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-image: url(https://www.tecnotree.com/wp-content/uploads/2022/08/Task-Prioritization.jpg);
+    background-size: cover;
+}
+.auth-container h1 {
+    margin-bottom: 50px;
+    color: #ffffff;
+}
+
+.auth-container p{
+    color: #ffffff;
+    font-weight: bolder;
+    margin-top: 20px;
+}
+
+.auth-container p button{
+    color: #ffffff;
+    /* background: none;
+    border: none; */
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.auth-form {
+    background-color: rgb(255, 255, 255, 0.9);
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+.auth-form h2 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.auth-form input {
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.switch-btn {
+    background: none;
+    border: none;
+    color: #007bff;
+    cursor: pointer;
+    padding: 0;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/*Alerts*/
+.error-message {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 12px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    border: 1px solid #f5c6cb;
+}
+
+.success-message {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 12px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    border: 1px solid #c3e6cb;
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+}
+
+.switch-btn:hover {
+    text-decoration: underline;
+}
+
+.hidden {
+    display: none;
+}
+
+/*Responsive*/
+@media (max-width: 650px) {
+    .app {
+        width: 90%;
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .auth-form {
+        width: 90%;
+        padding: 20px;
+    }
+}
